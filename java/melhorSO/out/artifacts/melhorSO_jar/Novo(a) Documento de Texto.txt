@@ -1,0 +1,3 @@
+@echo off
+java -jar "E:\programacao\ADS_UNIVALI\java\melhorSO\out\artifacts\melhorSO_jar\melhorSO.jar"
+pause
